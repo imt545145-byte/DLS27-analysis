@@ -9,3 +9,5 @@ This public repository contains documentation and metadata from a static analysi
 - `site/` — a small static index for browsing the public documentation.
 
 The repository is for research and documentation. It does not redistribute the game or its proprietary assets.
+
+Maintainer: [@imt545145-byte](https://github.com/imt545145-byte)
