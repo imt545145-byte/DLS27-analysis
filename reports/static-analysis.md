@@ -1,0 +1,275 @@
+# DLS27V2 APK static analysis
+
+SHA-256: `d5a1d9d815f4ec1f3b9b1ca3a520e3d32726f3d8665da4ca6b82b73a011293cf`
+
+## Findings
+- ZIP/APK encryption: none; `unzip -t` passed.
+- DEX files: 5
+- Native libraries: 12 (arm64-v8a)
+- The package contains `libpairipcore.so`, `libsigner.so`, and `libDLS27.so`.
+- Static strings indicate signature/license/root/debug checks.
+- JADX output completed with errors (244 errors on the first pass); this is expected for obfuscated/native-heavy code and is not equivalent to decrypting native code.
+
+## Extracted paths
+- Unpacked APK: `/home/ubuntu/dls27_unpacked`
+- JADX source: `/home/ubuntu/dls27_analysis/jadx_src`
+- Native libraries: `/home/ubuntu/dls27_analysis/native`
+
+## Selected indicators
+### classes.dex
+- `	UNITY_TAG`
+- `	encrypted`
+- `	signature`
+- ` APK has more than one signature.`
+- ` AVAILABLE_MEMORY_TIER_UNPARSABLE`
+- ` Failed to unbind license service`
+- ` Lcom/firsttouchgames/ftt/FTTANR;`
+- ` Lcom/firsttouchgames/ftt/FTTIAP;`
+- ` Lcom/firsttouchgames/ftt/FTTJNI;`
+- ` Lcom/unity3d/ads/InterstitialAd;`
+- ` cannot be saved using the current SaveableStateRegistry. The default implementation only supports types which can be stored inside the Bundle. Please consider implementing a custo`
+- ` mediation_debugger_activity_menu`
+- `!, findByIssuerAndSignatureMethod=`
+- `!Cannot use AES-CMAC in FIPS-mode.`
+- `!Cannot use AesGcmSiv in FIPS mode`
+- `!Failed to bind to license service`
+- `!Lcom/unity3d/ads/UnityAdsErrorKt;`
+- `!setWebViewMediaIntegrityApiStatus`
+- `"END_OF_CENTRAL_DIRECTORY_SIGNATURE`
+- `"Lcom/google/ads/mediation/unity/a;`
+- `"Lcom/google/ads/mediation/unity/b;`
+- `"Lcom/google/ads/mediation/unity/c;`
+- `"Lcom/google/ads/mediation/unity/d;`
+- `"Lcom/google/ads/mediation/unity/e;`
+- `"Lcom/google/ads/mediation/unity/f;`
+- `"Lcom/google/ads/mediation/unity/g;`
+- `"Lcom/google/ads/mediation/unity/h;`
+- `"Lcom/unity3d/ads/RewardedOffersAd;`
+- `"TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA`
+- `"TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA`
+- `"Unity Ads initialization failed: [`
+- `"WEBVIEW_MEDIA_INTEGRITY_API_STATUS`
+- `"applovin_debugger_list_item_detail`
+- `"com.google.unity.ads.UNITY_VERSION`
+- `"encryptedAdAttestationStatemement_`
+- `"experiment_ids_encrypted_list_blob`
+- `"unable to get issues and signature`
+- `#Lcom/unity3d/ads/metadata/MetaData;`
+- `#Unity Ads initialized successfully.`
+- `#findTrustAnchorByIssuerAndSignature`
+### classes2.dex
+- `	SIGNATURE`
+- `	Unity Ads`
+- `	signature`
+- ` '. Assuming AES-CTR crypto mode.`
+- ` ENCRYPTED_DEVICE_ID_FOR_PLAY_ADS`
+- ` Lcom/firsttouchgames/ftt/FTTANR;`
+- ` Lcom/firsttouchgames/ftt/FTTIAP;`
+- ` Lcom/firsttouchgames/ftt/FTTJNI;`
+- ` Lcom/pairip/InitContextProvider;`
+- ` TLS_DHE_DSS_WITH_AES_128_CBC_SHA`
+- ` TLS_DHE_DSS_WITH_AES_256_CBC_SHA`
+- ` TLS_DHE_RSA_WITH_AES_128_CBC_SHA`
+- ` TLS_DHE_RSA_WITH_AES_256_CBC_SHA`
+- ` TLS_DH_anon_WITH_AES_128_CBC_SHA`
+- ` TLS_DH_anon_WITH_AES_256_CBC_SHA`
+- ` mediation_debugger_activity_menu`
+- ` signature`
+- ` signature did not verify`
+- `!SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA`
+- `!SSL_RSA_EXPORT_WITH_DES40_CBC_SHA`
+- `!TLS_DHE_RSA_WITH_3DES_EDE_CBC_SHA`
+- `!TLS_ECDH_RSA_WITH_AES_128_CBC_SHA`
+- `!TLS_ECDH_RSA_WITH_AES_256_CBC_SHA`
+- `!TLS_RSA_EXPORT_WITH_DES40_CBC_SHA`
+- `!TLS_RSA_WITH_CAMELLIA_128_CBC_SHA`
+- `!TLS_RSA_WITH_CAMELLIA_256_CBC_SHA`
+- `!TURTLEX_ENCRYPTED_INTEREST_GROUPS`
+- `"ENCRYPTED_CONTEXTUAL_REQUEST_STATE`
+- `"ENCRYPTED_SELLER_RENDERING_SIGNALS`
+- `"Failed to parse signature record #`
+- `"Lcom/google/ads/mediation/unity/a;`
+- `"Lcom/google/ads/mediation/unity/c;`
+- `"Lcom/google/ads/mediation/unity/d;`
+- `"Lcom/google/ads/mediation/unity/f;`
+- `"Lcom/google/ads/mediation/unity/g;`
+- `"Lcom/google/ads/mediation/unity/h;`
+- `"Ljava/security/SignatureException;`
+- `"Parsing XAesGcmParameters failed: `
+- `"TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA`
+- `"TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA`
+### classes3.dex
+- `	<UnityAd:`
+- `	doLicense`
+- `	encrypt_p`
+- `	is_rooted`
+- `	signature`
+- `	universal`
+- ` '. Assuming AES-CTR crypto mode.`
+- ` Lcom/firsttouchgames/ftt/FTTANR;`
+- ` Lcom/firsttouchgames/ftt/FTTJNI;`
+- ` Lcom/iab/omid/library/unity3d/a;`
+- ` Lcom/iab/omid/library/unity3d/b;`
+- ` Lcom/iab/omid/library/unity3d/c;`
+- ` Lcom/unity3d/ads/BannerAd$1$1$2;`
+- ` Lcom/unity3d/ads/InterstitialAd;`
+- ` Lcom/unity3d/ads/RewardedAd$1$1;`
+- ` No valid opportunity id provided`
+- ` Parsing AesCtrHmacAeadKey failed`
+- ` RSA_SSA_PKCS1_3072_SHA256_F4_RAW`
+- ` RSA_SSA_PKCS1_4096_SHA512_F4_RAW`
+- ` cannot be saved using the current SaveableStateRegistry. The default implementation only supports types which can be stored inside the Bundle. Please consider implementing a custo`
+- ` device-encrypted-storage-info.pb`
+- ` sampleDescriptionEncryptionBoxes`
+- `!/UnityAdsStorage-public-data.json`
+- `!Can not use AES-EAX in FIPS-mode.`
+- `!Cannot use AES-CMAC in FIPS-mode.`
+- `!ERR_CERT_WEAK_SIGNATURE_ALGORITHM`
+- `!Lcom/unity3d/ads/ShowFinishState;`
+- `!Lcom/unity3d/ads/UnityAdsErrorKt;`
+- `!Lcom/unity3d/coherence/Coherence;`
+- `!Lcom/unity3d/mediation/LevelPlay;`
+- `!Ljava/security/interfaces/RSAKey;`
+- `!Parsing AesEaxParameters failed: `
+- `!Parsing AesGcmParameters failed: `
+- `!Parsing RsaSsaPssPublicKey failed`
+- `!RSA SSA PSS Parameters (variant: `
+- `!com.iab.omid.library.unity3d.Omid`
+- `!com.unity3d.ads.RewardedAd$show$2`
+- `!getLevel$unity_ads_defaultRelease`
+- `!getSampleDescriptionEncryptionBox`
+- `!opportunityIdPlacementValidation_`
+### classes4.dex
+- `Ldalvik/annotation/Signature;`
+### classes5.dex
+- `%com.firsttouchgames.dls7.MainActivity`
+- `&Lcom/firsttouchgames/dls7/LocalLeague;`
+- `&Lcom/firsttouchgames/dls7/LocalPass25;`
+- `'Lcom/firsttouchgames/dls7/LocalDraft25;`
+- `'Lcom/firsttouchgames/dls7/LocalEconomy;`
+- `'Lcom/firsttouchgames/dls7/LocalModes25;`
+- `'Lcom/firsttouchgames/dls7/LocalSeasons;`
+- `(Lcom/firsttouchgames/dls7/OfflineForm26;`
+- `(Lcom/firsttouchgames/dls7/OfflineGame26;`
+- `(Lcom/firsttouchgames/dls7/OfflinePass26;`
+- `(Lcom/firsttouchgames/dls7/ReportEmail25;`
+- `)Lcom/firsttouchgames/dls7/LocalCatalog25;`
+- `)Lcom/firsttouchgames/dls7/LocalProfile25;`
+- `)Lcom/firsttouchgames/dls7/LocalService25;`
+- `)Lcom/firsttouchgames/dls7/TeamsCatalog25;`
+- `*Lcom/firsttouchgames/dls7/CustomDroicer25;`
+- `+Lcom/firsttouchgames/dls7/LocalTransport25;`
+- `+Lcom/firsttouchgames/dls7/OfflineCoaches26;`
+- `+Lcom/firsttouchgames/dls7/OfflinePhysios26;`
+- `+Lcom/firsttouchgames/dls7/OfflineStadium26;`
+- `,Lcom/firsttouchgames/dls7/LocalExhibition25;`
+- `,Lcom/firsttouchgames/dls7/LocalMarketLock25;`
+- `,Lcom/firsttouchgames/dls7/OfflineProtocol26;`
+- `,Lcom/firsttouchgames/dls7/OfflineProvider25;`
+- `,Lcom/firsttouchgames/dls7/OfflineProvider26;`
+- `,Lcom/firsttouchgames/dls7/StadiumGeometry25;`
+- `-Lcom/firsttouchgames/dls7/DiagnosticReport25;`
+- `-Lcom/firsttouchgames/dls7/LocalDiagnostics25;`
+- `-Lcom/firsttouchgames/dls7/OfflineScenarios26;`
+- `.Lcom/firsttouchgames/dls7/DiagnosticContext25;`
+- `.Lcom/firsttouchgames/dls7/OfflineChallenges26;`
+- `/Lcom/firsttouchgames/dls7/OfflinePrizeLadder26;`
+- `/Lcom/firsttouchgames/dls7/OfflineRecruitment26;`
+- `0Lcom/firsttouchgames/dls7/BundledAssetsProvider;`
+- `1Lcom/firsttouchgames/dls7/OfflineGame26$Prepared;`
+- `3Lcom/firsttouchgames/dls7/LocalProfileConnection25;`
+- `5Lcom/firsttouchgames/dls7/LocalDiagnostics25$Failure;`
+- `5Lcom/firsttouchgames/dls7/LocalProfileConnection25$1;`
+- `6Lcom/firsttouchgames/dls7/LocalDiagnostics25$Incident;`
+- `7Lcom/firsttouchgames/dls7/OfflineChallenges26$Rejected;`
+### libc++_shared.so
+- `ampersand`
+### libcrashlytics-common.so
+- `Bad CodeView signature in module`
+- `CodeView record in module too small to contain signature`
+- `invalid signature 0x`
+- `minidump signature mismatch`
+### libDLS27.so
+- `, Signature=`
+- `APP_SIGNATURE_FAIL`
+- `BLACK_FRIDAY`
+- `CommitLicenseData`
+- `DeviceRooted`
+- `GOOGLELICENSECHECK`
+- `GetAppSignature`
+- `GetDataSignature`
+- `GetLicenseCheckResult`
+- `GetPowerSaveMode`
+- `GetServerSignature`
+- `INTRO_MATCH_CUSTOMSTADIUM_ESTADIO_UNIVERSAL`
+- `InvalidSignatureException`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AdMobInterstitialPingback`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AddTouch`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AdjustVerificationFailed`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AdjustVerificationSucceeded`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AnalyticsProfileStateCB`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AnalyticsSegmentsCB`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AnalyticsUserGroupCB`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AnalyticsUserIDCB`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AnalyticsUserProgressCB`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AnalyticsUserTypeCB`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AnalyticsUserUUIDCB`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AppBecomeActive`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AppDestroyed`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AppPaused`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AppPausedGfx`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AppResignActive`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AppResumed`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AppResumedGfx`
+- `Java_com_firsttouchgames_ftt_FTTJNI_AreConnectedToGoogle`
+- `Java_com_firsttouchgames_ftt_FTTJNI_BackButtonPressed`
+- `Java_com_firsttouchgames_ftt_FTTJNI_BannerFailAnalytic`
+- `Java_com_firsttouchgames_ftt_FTTJNI_BannerPlayAnalytic`
+- `Java_com_firsttouchgames_ftt_FTTJNI_BannerTriggerRefresh`
+- `Java_com_firsttouchgames_ftt_FTTJNI_BillingClientFailAnalytics`
+- `Java_com_firsttouchgames_ftt_FTTJNI_CacheInterstitialFailed`
+- `Java_com_firsttouchgames_ftt_FTTJNI_CacheInterstitialSucceeded`
+- `Java_com_firsttouchgames_ftt_FTTJNI_CacheRewardedVideoFailed`
+### libpairipcore.so
+- `libpairipcore.so`
+### libunitycoherencenative.so
+- `()Lcom/unity3d/coherence/CoherenceInitConfig;`
+- `(I)Lcom/unity3d/coherence/CoherenceInitConfig$Builder;`
+- `(Lcom/unity3d/coherence/CoherenceInitConfig;)V`
+- `(Ljava/lang/String;Ljava/lang/String;)Lcom/unity3d/coherence/HttpResult;`
+- `(Ljava/lang/String;Ljava/lang/String;[B)Lcom/unity3d/coherence/HttpResult;`
+- `Java_com_unity3d_coherence_CoherenceBridge_getCommonAttributes`
+- `Java_com_unity3d_coherence_CoherenceBridge_getVersions`
+- `Java_com_unity3d_coherence_CoherenceBridge_init`
+- `Java_com_unity3d_coherence_CoherenceBridge_isInitialized`
+- `Java_com_unity3d_coherence_CoherenceBridge_postPlatformEvent`
+- `Java_com_unity3d_coherence_CoherenceBridge_protectFromReflection`
+- `Java_com_unity3d_coherence_CoherenceBridge_reflectionDenied`
+- `Java_com_unity3d_coherence_CoherenceBridge_setExternalUserId`
+- `Java_com_unity3d_coherence_CoherenceBridge_setLogHandler`
+- `Java_com_unity3d_coherence_CoherenceBridge_vmCreate`
+- `Java_com_unity3d_coherence_CoherenceBridge_vmDrop`
+- `Java_com_unity3d_coherence_CoherenceBridge_vmInvokeMain`
+- `Java_com_unity3d_coherence_CoherenceBridge_vmLastError`
+- `Java_com_unity3d_coherence_CoherenceBridge_warmPlugins`
+- `NSt6__ndk110__function6__funcIZN5unity4data2vm6detail8VmThread5startEPKhmE3$_0NS_9allocatorIS9_EEFvvEEE`
+- `NSt6__ndk120__shared_ptr_emplaceIN5unity4data2vm6detail2VmENS_9allocatorIS5_EEEE`
+- `NSt6__ndk120__shared_ptr_emplaceIN5unity4data2vm6detail8VmThread6SharedENS_9allocatorIS6_EEEE`
+- `NSt6__ndk120__shared_ptr_emplaceIN5unity4data2vm6detail8VmThreadENS_9allocatorIS5_EEEE`
+- `NSt6__ndk120__shared_ptr_emplaceIN5unity4data3bus10VmEndpointENS_9allocatorIS4_EEEE`
+- `NSt6__ndk120__shared_ptr_emplaceIN5unity4data6detail11EventSender6SharedENS_9allocatorIS5_EEEE`
+- `NSt6__ndk120__shared_ptr_emplaceIN5unity4data6detail13HttpRetryStopENS_9allocatorIS4_EEEE`
+- `NSt6__ndk120__shared_ptr_emplaceIN5unity4data6detail19PlatformQueryWorker6SharedENS_9allocatorIS5_EEEE`
+- `ZN5unity4data2vm6detail8VmThread5startEPKhmE3$_0`
+- `com.unity3d.coherence.CoherenceInitConfig$Builder`
+- `com.unity3d.coherence.CoherenceLibrary`
+- `com/unity3d/coherence/VmInvokeResult`
+- `failed to check signature '%s' and resolve pointer params for import function (%s, %s)`
+- `host fn arity mismatch vs registered signature`
+- `https://datalib.unity3d.com/v1/ingest`
+- `https://datalib.unity3d.com/v1/init`
+- `libunitycoherencenative.so`
+- `unity_alloc`
+- `unity_coherence_library_init`
+- `unity_els`
+- `unity_main`

@@ -1,0 +1,140 @@
+# DLS27 content inventory
+
+Total asset files: 638
+
+- custom/unknown: 69
+- KPX-pak: 53
+- STH/custom: 513
+- zlib: 3
+
+## Largest content packs
+
+- 83,042,548 bytes — `KPX-pak` — `droicer/packs/comm_eng.pak`
+- 64,264,540 bytes — `KPX-pak` — `droicer/packs/playerphotos.pak`
+- 51,755,872 bytes — `KPX-pak` — `data/models.pak`
+- 43,759,440 bytes — `KPX-pak` — `droicer/packs/topmipsc.pak`
+- 41,554,832 bytes — `KPX-pak` — `data/fe.pak`
+- 41,198,796 bytes — `KPX-pak` — `droicer/packs/topmipsa.pak`
+- 27,711,972 bytes — `KPX-pak` — `droicer/packs/topmipsb.pak`
+- 20,447,252 bytes — `KPX-pak` — `droicer/packs/music.pak`
+- 18,176,304 bytes — `KPX-pak` — `droicer/packs/facilities.pak`
+- 16,232,756 bytes — `KPX-pak` — `data/env.pak`
+- 13,915,976 bytes — `KPX-pak` — `data/anims/anims.pak`
+- 7,397,616 bytes — `KPX-pak` — `data/generic_players.pak`
+- 5,453,048 bytes — `custom/unknown` — `audience_network/classes.dex`
+- 5,421,298 bytes — `custom/unknown` — `droicer/offline26/catalog26.json`
+- 3,681,636 bytes — `KPX-pak` — `data/text.pak`
+- 2,599,464 bytes — `KPX-pak` — `droicer/packs/stad_firecrest.pak`
+- 2,363,377 bytes — `custom/unknown` — `data/audio/bakermat - wahejo.m4a`
+- 2,323,400 bytes — `KPX-pak` — `data/playerphotos_special.pak`
+- 2,309,352 bytes — `KPX-pak` — `data/playerphotos.pak`
+- 2,300,733 bytes — `custom/unknown` — `data/audio/sfxstream.bnk`
+- 1,937,052 bytes — `KPX-pak` — `droicer/packs/stad_aardvark.pak`
+- 1,901,420 bytes — `KPX-pak` — `droicer/packs/stad_beluga.pak`
+- 1,899,728 bytes — `KPX-pak` — `data/shaders.pak`
+- 1,703,544 bytes — `KPX-pak` — `data/game.pak`
+- 1,635,924 bytes — `KPX-pak` — `droicer/packs/stad_capybara.pak`
+- 1,532,559 bytes — `custom/unknown` — `data/audio/commentary_ftue.bnk`
+- 1,313,568 bytes — `KPX-pak` — `droicer/packs/stad_echidna.pak`
+- 1,287,732 bytes — `KPX-pak` — `droicer/packs/trophy_div3.pak`
+- 1,278,624 bytes — `custom/unknown` — `data/audio/commentary_shipped_arabic.bnk`
+- 1,272,436 bytes — `KPX-pak` — `droicer/packs/trophy_diamond.pak`
+- 1,086,884 bytes — `KPX-pak` — `droicer/packs/fac_med_4_6.pak`
+- 1,072,496 bytes — `custom/unknown` — `data/audio/commentary_shipped_spanish.bnk`
+- 1,035,365 bytes — `custom/unknown` — `droicer/offline26/config26.json`
+- 963,888 bytes — `custom/unknown` — `data/audio/commentary_shipped_brazilianportuguese.bnk`
+- 962,412 bytes — `KPX-pak` — `droicer/packs/trophy_gccup.pak`
+- 941,980 bytes — `KPX-pak` — `droicer/packs/trophy_allstar_cup.pak`
+- 936,304 bytes — `STH/custom` — `data/starhead_sym/built/properties/27514.sth`
+- 936,304 bytes — `STH/custom` — `data/starhead_sym/built/properties/26834.sth`
+- 933,320 bytes — `KPX-pak` — `droicer/packs/trophy_internationalcup.pak`
+- 926,897 bytes — `custom/unknown` — `data/audio/commentary_shipped_turkish.bnk`
+- 924,480 bytes — `KPX-pak` — `droicer/packs/trophy_div2.pak`
+- 918,696 bytes — `STH/custom` — `data/starhead_sym/built/properties/27842.sth`
+- 901,884 bytes — `KPX-pak` — `droicer/packs/trophy_elite_div.pak`
+- 899,454 bytes — `STH/custom` — `data/starhead_sym/built/properties/29402.sth`
+- 899,454 bytes — `STH/custom` — `data/starhead_sym/built/properties/27191.sth`
+- 899,454 bytes — `STH/custom` — `data/starhead_sym/built/properties/27135.sth`
+- 899,454 bytes — `STH/custom` — `data/starhead_sym/built/properties/15226.sth`
+- 895,737 bytes — `custom/unknown` — `data/audio/commentary_shipped_french.bnk`
+- 877,704 bytes — `KPX-pak` — `droicer/packs/trophy_div1.pak`
+- 870,988 bytes — `KPX-pak` — `droicer/packs/trophy_allstar_match.pak`
+- 866,840 bytes — `KPX-pak` — `droicer/packs/trophy_legendary.pak`
+- 855,035 bytes — `STH/custom` — `data/starhead_sym/built/properties/29284.sth`
+- 855,035 bytes — `STH/custom` — `data/starhead_sym/built/properties/27843.sth`
+- 855,035 bytes — `STH/custom` — `data/starhead_sym/built/properties/16327.sth`
+- 853,960 bytes — `KPX-pak` — `droicer/packs/fac_med_1_3.pak`
+- 852,824 bytes — `STH/custom` — `data/starhead_sym/built/properties/7458.sth`
+- 846,064 bytes — `KPX-pak` — `data/nis.pak`
+- 844,300 bytes — `STH/custom` — `data/starhead_sym/built/properties/14124.sth`
+- 830,910 bytes — `STH/custom` — `data/starhead_sym/built/properties/27833.sth`
+- 830,910 bytes — `STH/custom` — `data/starhead_sym/built/properties/18044.sth`
+- 829,919 bytes — `STH/custom` — `data/starhead_sym/built/properties/29403.sth`
+- 829,919 bytes — `STH/custom` — `data/starhead_sym/built/properties/29285.sth`
+- 829,919 bytes — `STH/custom` — `data/starhead_sym/built/properties/12434.sth`
+- 828,602 bytes — `STH/custom` — `data/starhead_sym/built/properties/16403.sth`
+- 827,534 bytes — `custom/unknown` — `data/audio/commentary_shipped_english.bnk`
+- 824,188 bytes — `KPX-pak` — `droicer/packs/fac_rec_1_3.pak`
+- 822,896 bytes — `STH/custom` — `data/starhead_sym/built/properties/29281.sth`
+- 822,896 bytes — `STH/custom` — `data/starhead_sym/built/properties/11519.sth`
+- 820,242 bytes — `STH/custom` — `data/starhead_sym/built/properties/17074.sth`
+- 820,093 bytes — `STH/custom` — `data/starhead_sym/built/properties/12336.sth`
+- 818,670 bytes — `STH/custom` — `data/starhead_sym/built/properties/10806.sth`
+- 817,698 bytes — `STH/custom` — `data/starhead_sym/built/properties/15162.sth`
+- 815,164 bytes — `KPX-pak` — `droicer/packs/trophy_playoffs.pak`
+- 813,412 bytes — `STH/custom` — `data/starhead_sym/built/properties/27513.sth`
+- 813,412 bytes — `STH/custom` — `data/starhead_sym/built/properties/16631.sth`
+- 813,088 bytes — `KPX-pak` — `droicer/packs/fac_acc_10_11.pak`
+- 810,182 bytes — `STH/custom` — `data/starhead_sym/built/properties/28327.sth`
+- 809,787 bytes — `STH/custom` — `data/starhead_sym/built/properties/21822.sth`
+- 806,833 bytes — `STH/custom` — `data/starhead_sym/built/properties/27675.sth`
+- 802,157 bytes — `STH/custom` — `data/starhead_sym/built/properties/17588.sth`
+- 799,629 bytes — `STH/custom` — `data/starhead_sym/built/properties/19966.sth`
+- 793,166 bytes — `STH/custom` — `data/starhead_sym/built/properties/29273.sth`
+- 792,702 bytes — `STH/custom` — `data/starhead_sym/built/properties/27534.sth`
+- 792,702 bytes — `STH/custom` — `data/starhead_sym/built/properties/20977.sth`
+- 791,247 bytes — `STH/custom` — `data/starhead_sym/built/properties/27511.sth`
+- 791,247 bytes — `STH/custom` — `data/starhead_sym/built/properties/18132.sth`
+- 790,383 bytes — `STH/custom` — `data/starhead_sym/built/properties/14961.sth`
+- 788,264 bytes — `STH/custom` — `data/starhead_sym/built/properties/16288.sth`
+- 785,784 bytes — `STH/custom` — `data/starhead_sym/built/properties/9583.sth`
+- 785,784 bytes — `STH/custom` — `data/starhead_sym/built/properties/28328.sth`
+- 785,540 bytes — `STH/custom` — `data/starhead_sym/built/properties/19921.sth`
+- 784,980 bytes — `STH/custom` — `data/starhead_sym/built/properties/17566.sth`
+- 783,753 bytes — `STH/custom` — `data/starhead_sym/built/properties/27830.sth`
+- 783,753 bytes — `STH/custom` — `data/starhead_sym/built/properties/21830.sth`
+- 782,460 bytes — `STH/custom` — `data/starhead_sym/built/properties/29278.sth`
+- 782,460 bytes — `STH/custom` — `data/starhead_sym/built/properties/29277.sth`
+- 782,460 bytes — `STH/custom` — `data/starhead_sym/built/properties/29276.sth`
+- 782,460 bytes — `STH/custom` — `data/starhead_sym/built/properties/29271.sth`
+- 782,460 bytes — `STH/custom` — `data/starhead_sym/built/properties/28993.sth`
+- 782,460 bytes — `STH/custom` — `data/starhead_sym/built/properties/26841.sth`
+- 782,460 bytes — `STH/custom` — `data/starhead_sym/built/properties/25848.sth`
+- 781,418 bytes — `STH/custom` — `data/starhead_sym/built/properties/18243.sth`
+- 780,830 bytes — `STH/custom` — `data/starhead_sym/built/properties/28188.sth`
+- 780,830 bytes — `STH/custom` — `data/starhead_sym/built/properties/17342.sth`
+- 778,507 bytes — `STH/custom` — `data/starhead_sym/built/properties/29289.sth`
+- 778,507 bytes — `STH/custom` — `data/starhead_sym/built/properties/17196.sth`
+- 776,706 bytes — `STH/custom` — `data/starhead_sym/built/properties/27518.sth`
+- 776,706 bytes — `STH/custom` — `data/starhead_sym/built/properties/17591.sth`
+- 774,677 bytes — `STH/custom` — `data/starhead_sym/built/properties/16397.sth`
+- 774,099 bytes — `STH/custom` — `data/starhead_sym/built/properties/17712.sth`
+- 773,324 bytes — `STH/custom` — `data/starhead_sym/built/properties/16589.sth`
+- 770,897 bytes — `STH/custom` — `data/starhead_sym/built/properties/17799.sth`
+- 770,143 bytes — `STH/custom` — `data/starhead_sym/built/properties/7293.sth`
+- 769,791 bytes — `STH/custom` — `data/starhead_sym/built/properties/382.sth`
+- 769,791 bytes — `STH/custom` — `data/starhead_sym/built/properties/25851.sth`
+- 769,791 bytes — `STH/custom` — `data/starhead_sym/built/properties/25850.sth`
+- 767,466 bytes — `STH/custom` — `data/starhead_sym/built/properties/2862.sth`
+- 766,492 bytes — `KPX-pak` — `droicer/packs/stad_duck.pak`
+- 766,221 bytes — `STH/custom` — `data/starhead_sym/built/properties/15589.sth`
+- 765,326 bytes — `STH/custom` — `data/starhead_sym/built/properties/28334.sth`
+
+## Notes
+- `assetmanifest.dat` is zlib-compressed and was decompressed successfully.
+- Main model pack: `data/models.pak` (KPX custom container).
+- Environment pack: `data/env.pak` (KPX custom container).
+- Animation pack: `data/anims/anims.pak` (KPX custom container).
+- Face/head assets: `data/starhead_sym/built/properties/*.sth` (custom STH/FTC format).
+- No standard UnityFS/UnityWeb/UnityRaw bundles were found.
+- No standard PNG/JPEG/glTF mesh files were found directly in the assets directory.

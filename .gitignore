@@ -1,0 +1,9 @@
+*.apk
+*.pak
+*.bnk
+*.m4a
+*.so
+*.dex
+*.tar.gz
+DLS27V2-audio/
+dls27_unpacked/

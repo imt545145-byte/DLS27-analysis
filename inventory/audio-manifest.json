@@ -1,0 +1,136 @@
+[
+  {
+    "file": "bnk/commentary_ftue.bnk",
+    "size": 1532559,
+    "sha256": "716e066407b52f3493b3fa71cf60fc13ba4970ccdaa596ff56d1dcefd119f0e6",
+    "header": "58424e4b030000002a0001005e0d0000"
+  },
+  {
+    "file": "bnk/commentary_shipped_arabic.bnk",
+    "size": 1278624,
+    "sha256": "e566936f6d491c38aa270aa4ee0abf3e5fd6f9c166d48e2b43eae83acccf15e3",
+    "header": "58424e4b03000000400001005d0d0000"
+  },
+  {
+    "file": "bnk/commentary_shipped_brazilianportuguese.bnk",
+    "size": 963888,
+    "sha256": "6f7c38abfe9cbd369d87a9adb76e755fef006e8d7b23edd7579dfb9427a6a2fd",
+    "header": "58424e4b03000000390001005e0d0000"
+  },
+  {
+    "file": "bnk/commentary_shipped_english.bnk",
+    "size": 827534,
+    "sha256": "8781abc40e380e4c5d63414dc6018e1834147368863761a287a964c640cda648",
+    "header": "58424e4b03000000400001005d0d0000"
+  },
+  {
+    "file": "bnk/commentary_shipped_french.bnk",
+    "size": 895737,
+    "sha256": "39bb21d1e6209bfd41bd8a5055de1f5923f94fc7c0e549aaba344e09289cfd1c",
+    "header": "58424e4b030000003a0001005d0d0000"
+  },
+  {
+    "file": "bnk/commentary_shipped_spanish.bnk",
+    "size": 1072496,
+    "sha256": "306c5ae909b0c25356f08df81e2f9b04da8f4d7b3d98f76a1830d494bfe89976",
+    "header": "58424e4b03000000400001005e0d0000"
+  },
+  {
+    "file": "bnk/commentary_shipped_turkish.bnk",
+    "size": 926897,
+    "sha256": "bdefc1f295104f5095896eaafe68bbc7eb5922fa19097fe2e0c1dbf479265f70",
+    "header": "58424e4b03000000400001005d0d0000"
+  },
+  {
+    "file": "bnk/sfx.bnk",
+    "size": 455724,
+    "sha256": "d97d53554ebf1fd26fe8b0122b8992de8c6b56a5b5ea2dddf23b4d83fd7e26c3",
+    "header": "58424e4b030000003f000200780e0000"
+  },
+  {
+    "file": "bnk/sfxstream.bnk",
+    "size": 2300733,
+    "sha256": "530b05611d51cdb495127908ebd3e3b82b94f0cbfd0e9a4acff4939151e16a96",
+    "header": "58424e4b03000000290001004f0e0000"
+  },
+  {
+    "file": "m4a/bakermat - wahejo.m4a",
+    "size": 2363377,
+    "sha256": "2f2ee631c8933ee9b2aaaf263fb290a955b46ecf59e872378ce08ab3795997b3",
+    "header": "00000018667479706d70343200000000",
+    "ffprobe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "aac",
+          "codec_long_name": "AAC (Advanced Audio Coding)",
+          "profile": "LC",
+          "codec_type": "audio",
+          "codec_tag_string": "mp4a",
+          "codec_tag": "0x6134706d",
+          "sample_fmt": "fltp",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 0,
+          "initial_padding": 0,
+          "id": "0x2",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/44100",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6429695,
+          "duration": "145.798073",
+          "bit_rate": "128012",
+          "nb_frames": "6279",
+          "extradata_size": 2,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0
+          },
+          "tags": {
+            "creation_time": "2026-09-07T11:14:27.000000Z",
+            "language": "und",
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        }
+      ],
+      "format": {
+        "filename": "/home/ubuntu/DLS27V2-audio/m4a/bakermat - wahejo.m4a",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "145.798073",
+        "size": "2363377",
+        "bit_rate": "129679",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "mp42",
+          "minor_version": "0",
+          "compatible_brands": "mp41isom",
+          "creation_time": "2026-09-07T11:14:27.000000Z"
+        }
+      }
+    }
+  }
+]
